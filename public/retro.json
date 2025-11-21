@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "category": "retro",
+    "club": "Barcelona",
+    "year": 1999,
+    "player": "Rivaldo",
+    "image": "https://i.ibb.co/MkvP0T0H/Gemini-Generated-Image-w0lmbbw0lmbbw0lm.png",
+    "price": 1650,
+    "oldPrice": 1990
+  },
+  {
+    "id": 2,
+    "category": "retro",
+    "club": "Barcelona",
+    "year": 2004,
+    "player": "Ronaldinho",
+    "image": "https://i.ibb.co/pj0P54Ys/Gemini-Generated-Image-rpfvjhrpfvjhrpfv.png",
+    "price": 1700,
+    "oldPrice": 2100
+  },
+  {
+    "id": 3,
+    "category": "retro",
+    "club": "Barcelona",
+    "year": 2010,
+    "player": "Messi",
+    "image": "https://i.ibb.co/Y4SNnhS1/Gemini-Generated-Image-juwfugjuwfugjuwf.png",
+    "price": 1750,
+    "oldPrice": 2200
+  },
+  {
+    "id": 4,
+    "category": "retro",
+    "club": "Real Madrid",
+    "year": 2002,
+    "player": "Zidane",
+    "image": "https://i.ibb.co/gZ4gVjRT/Gemini-Generated-Image-xjst17xjst17xjst.png",
+    "price": 1700,
+    "oldPrice": 2150
+  },
+  {
+    "id": 5,
+    "category": "retro",
+    "club": "Real Madrid",
+    "year": 2009,
+    "player": "Cristiano Ronaldo",
+    "image": "https://i.ibb.co/qLmmHwwt/Gemini-Generated-Image-jg5x0rjg5x0rjg5x.png",
+    "price": 1750,
+    "oldPrice": 2250
+  },
+  {
+    "id": 6,
+    "category": "retro",
+    "club": "Real Madrid",
+    "year": 2001,
+    "player": "Raul",
+    "image": "https://i.ibb.co/DDbzT0J5/Gemini-Generated-Image-lyn05wlyn05wlyn0.png",
+    "price": 1600,
+    "oldPrice": 1950
+  },
+  {
+    "id": 7,
+    "category": "retro",
+    "club": "AC Milan",
+    "year": 2007,
+    "player": "Kaka",
+    "image": "https://i.ibb.co.com/SDPd0Q6t/Gemini-Generated-Image-t6hgqft6hgqft6hg.png",
+    "price": 1650,
+    "oldPrice": 2100
+  },
+  {
+    "id": 8,
+    "category": "retro",
+    "club": "AC Milan",
+    "year": 2005,
+    "player": "Shevchenko",
+    "image": "https://i.ibb.co.com/Sw8ydvrB/Gemini-Generated-Image-coer0ycoer0ycoer.png",
+    "price": 1600,
+    "oldPrice": 2050
+  },
+  {
+    "id": 9,
+    "category": "retro",
+    "club": "AC Milan",
+    "year": 1994,
+    "player": "Maldini",
+    "image": "https://i.ibb.co.com/LD63ZcpT/Gemini-Generated-Image-b0wum6b0wum6b0wu.png",
+    "price": 1700,
+    "oldPrice": 2150
+  },
+  {
+    "id": 10,
+    "category": "retro",
+    "club": "Inter Milan",
+    "year": 1998,
+    "player": "Ronaldo Nazario",
+    "image": "https://i.ibb.co.com/cS5NVJjg/Gemini-Generated-Image-h5x9fph5x9fph5x9.png",
+    "price": 1750,
+    "oldPrice": 2200
+  },
+  {
+    "id": 11,
+    "category": "retro",
+    "club": "Inter Milan",
+    "year": 2010,
+    "player": "Sneijder",
+    "image": "https://i.ibb.co/R4BbWRsd/Gemini-Generated-Image-jpp02njpp02njpp0.png",
+    "price": 1650,
+    "oldPrice": 2100
+  },
+  {
+    "id": 12,
+    "category": "retro",
+    "club": "Inter Milan",
+    "year": 2006,
+    "player": "Zanetti",
+    "image": "https://i.ibb.co.com/v655jrP2/Gemini-Generated-Image-lpu6wvlpu6wvlpu6.png",
+    "price": 1600,
+    "oldPrice": 2000
+  },
+  {
+    "id": 13,
+    "category": "retro",
+    "club": "Manchester United",
+    "year": 1999,
+    "player": "David Beckham",
+    "image": "https://i.ibb.co.com/whVsbZnQ/Gemini-Generated-Image-38t9p038t9p038t9.png",
+    "price": 1700,
+    "oldPrice": 2150
+  },
+  {
+    "id": 14,
+    "category": "retro",
+    "club": "Manchester United",
+    "year": 2008,
+    "player": "Cristiano Ronaldo",
+    "image": "https://i.ibb.co/fYSPnkp4/Gemini-Generated-Image-rbarhurbarhurbar.png",
+    "price": 1750,
+    "oldPrice": 2250
+  },
+  {
+    "id": 15,
+    "category": "retro",
+    "club": "Manchester United",
+    "year": 2005,
+    "player": "Rooney",
+    "image": "https://i.ibb.co.com/whBBy1D5/Gemini-Generated-Image-46xuyc46xuyc46xu.png",
+    "price": 1600,
+    "oldPrice": 2050
+  },
+  {
+    "id": 16,
+    "category": "retro",
+    "club": "england",
+    "year": 1998,
+    "player": "Thierry Henry",
+    "image": "https://i.ibb.co/d031S51B/Gemini-Generated-Image-kwmbvdkwmbvdkwmb.png",
+    "price": 1700,
+    "oldPrice": 2150
+  },
+  {
+    "id": 17,
+    "category": "retro",
+    "club": "Arsenal",
+    "year": 2002,
+    "player": "Dennis Bergkamp",
+    "image": "https://i.ibb.co.com/6JnLSfVY/Gemini-Generated-Image-8itsry8itsry8its.png",
+    "price": 1600,
+    "oldPrice": 2050
+  },
+  {
+    "id": 18,
+    "category": "retro",
+    "club": "Juventus",
+    "year": 2003,
+    "player": "Del Piero",
+    "image": "https://i.ibb.co.com/j9YrrkfP/Gemini-Generated-Image-txojvctxojvctxoj.png",
+    "price": 1700,
+    "oldPrice": 2200
+  },
+  {
+    "id": 19,
+    "category": "retro",
+    "club": "Juventus",
+    "year": 1997,
+    "player": "Zidane",
+    "image": "https://i.ibb.co/WWfbWmS2/Gemini-Generated-Image-qlnpzbqlnpzbqlnp.png",
+    "price": 1650,
+    "oldPrice": 2100
+  },
+  {
+    "id": 20,
+    "category": "retro",
+    "club": "Bayern Munich",
+    "year": 2001,
+    "player": "Oliver Kahn",
+    "image": "https://i.ibb.co.com/srtNm8K/Gemini-Generated-Image-8pgcw28pgcw28pgc.png",
+    "price": 1700,
+    "oldPrice": 2150
+  }
+]

@@ -1,0 +1,22 @@
+[
+  { "id": 1, "category": "most", "club": "Barcelona", "image": "https://i.ibb.co/Cpmf2Nxh/Gemini-Generated-Image-efoqkyefoqkyefoq.png", "price": 1290, "oldPrice": 1590 },
+  { "id": 2, "category": "most", "club": "Real Madrid", "image": "https://i.ibb.co/sdKhV9G4/Gemini-Generated-Image-acna40acna40acna.png", "price": 1350, "oldPrice": 1650 },
+  { "id": 3, "category": "most", "club": "Manchester United", "image": "https://i.ibb.co/q34SYVH3/Gemini-Generated-Image-mltk85mltk85mltk.png", "price": 1250, "oldPrice": 1500 },
+  { "id": 4, "category": "most", "club": "Manchester City", "image": "https://i.ibb.co/LzWYW7wx/Gemini-Generated-Image-u3e3qau3e3qau3e3.png", "price": 1300, "oldPrice": 1600 },
+  { "id": 5, "category": "most", "club": "Liverpool", "image": "https://i.ibb.co/JjMJMzkW/Gemini-Generated-Image-iipcr9iipcr9iipc.png", "price": 1280, "oldPrice": 1550 },
+  { "id": 6, "category": "most", "club": "Chelsea", "image": "https://i.ibb.co/Hp3D0fFd/Gemini-Generated-Image-mvtue5mvtue5mvtu.png", "price": 1220, "oldPrice": 1500 },
+  { "id": 7, "category": "most", "club": "Arsenal", "image": "https://i.ibb.co/HLD7cFc5/Gemini-Generated-Image-e3akgue3akgue3ak.png", "price": 1270, "oldPrice": 1580 },
+  { "id": 8, "category": "most", "club": "Tottenham Hotspur", "image": "https://i.ibb.co/Hfs9DQYK/Gemini-Generated-Image-deec4ydeec4ydeec.png", "price": 1190, "oldPrice": 1450 },
+  { "id": 9, "category": "most", "club": "Juventus", "image": "https://i.ibb.co/JFtH1Hm6/Gemini-Generated-Image-178iq0178iq0178i.png", "price": 1400, "oldPrice": 1700 },
+  { "id": 10, "category": "Jersey", "club": "AC Milan", "image": "https://i.ibb.co/PvYn1TvM/Gemini-Generated-Image-xj6qgixj6qgixj6q.png", "price": 1350, "oldPrice": 1650 },
+  { "id": 11, "category": "Jersey", "club": "Inter Milan", "image": "https://i.ibb.co/5g9YGDVf/Gemini-Generated-Image-gco239gco239gco2.png", "price": 1330, "oldPrice": 1600 },
+  { "id": 12, "category": "Jersey", "club": "AS Roma", "image": "https://i.ibb.co/fzD3KyFw/Gemini-Generated-Image-s96w9bs96w9bs96w.png", "price": 1290, "oldPrice": 1500 },
+  { "id": 13, "category": "Jersey", "club": "Atletico Madrid", "image": "https://i.ibb.co/3yhfbg1W/Gemini-Generated-Image-l2n31yl2n31yl2n3.png", "price": 1320, "oldPrice": 1600 },
+  { "id": 14, "category": "Jersey", "club": "Paris Saint Germain", "image": "https://i.ibb.co/TDPhhGMn/Gemini-Generated-Image-j7k2z8j7k2z8j7k2.png", "price": 1450, "oldPrice": 1800 },
+  { "id": 15, "category": "most", "club": "Bayern Munich", "image": "https://i.ibb.co/PvxTPQZh/Gemini-Generated-Image-6l8d236l8d236l8d.png", "price": 1420, "oldPrice": 1750 },
+  { "id": 16, "category": "Jersey", "club": "Borussia Dortmund", "image": "https://i.ibb.co/B5Cwk3Dy/Gemini-Generated-Image-is9r1is9r1is9r1i.png", "price": 1280, "oldPrice": 1550 },
+  { "id": 17, "category": "Jersey", "club": "Ajax", "image": "https://i.ibb.co/tPcqzgVK/Gemini-Generated-Image-hxhac0hxhac0hxha.png", "price": 1200, "oldPrice": 1450 },
+  { "id": 18, "category": "Jersey", "club": "Napoli", "image": "https://i.ibb.co/8LLwpbN1/Gemini-Generated-Image-n3n767n3n767n3n7.png", "price": 1300, "oldPrice": 1600 },
+  { "id": 19, "category": "Jersey", "club": "Benfica", "image": "https://i.ibb.co/zV11dTqy/Gemini-Generated-Image-i2f37li2f37li2f3.png", "price": 1180, "oldPrice": 1400 },
+  { "id": 20, "category": "Jersey", "club": "Sporting CP", "image": "https://i.ibb.co/xStK3tCw/Gemini-Generated-Image-emusrtemusrtemus.png", "price": 1150, "oldPrice": 1380 }
+]
