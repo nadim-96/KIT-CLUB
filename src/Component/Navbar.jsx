@@ -16,7 +16,7 @@ function Navbar() {
   };
 
   return (
-    <div className="navbar bg-black/60 text-white shadow-sm sticky top-0 z-50">
+    <div className="navbar bg-black/90 text-white shadow-sm sticky top-0 z-50">
       
       {/* LEFT */}
       <div className="navbar-start">
@@ -45,7 +45,7 @@ function Navbar() {
             className="menu menu-sm dropdown-content bg-base-200 text-black rounded-box mt-3 w-52 p-2 shadow z-20"
           >
             <li><NavLink to="/">Home</NavLink></li>
-            <li><NavLink to="/new">New Arrived</NavLink></li>
+            <li><NavLink to="/retro">Retro Collections</NavLink></li>
             <li><NavLink to="/club">Club Jersey</NavLink></li>
             <li><NavLink to="/country">Country Jersey</NavLink></li>
             <li><NavLink to="/coming">Coming Soon</NavLink></li>
@@ -83,7 +83,7 @@ function Navbar() {
         {/* SEARCH */}
         <div className="flex items-center bg-base-200/70 px-2 py-1 rounded-full shadow-inner">
           <FaSearch
-            className="text-gray-500 text-[16px] mr-1 cursor-pointer"
+            className="text-orange-600 text-[16px] mr-1 cursor-pointer"
             onClick={handleSearch}
           />
 
@@ -98,7 +98,7 @@ function Navbar() {
         </div>
 
         <NavLink>
-          <FaShoppingCart className="text-2xl" />
+          <FaShoppingCart className="text-2xl text-orange-600" />
         </NavLink>
 
       </div>

@@ -39,8 +39,8 @@ const Hero = () => {
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-black/40" />
-            <div className="absolute inset-0 flex flex-col justify-center px-10 md:px-20">
-              <h1 className="text-4xl md:text-6xl font-bold mb-6 text-center">
+            <div className="absolute inset-0 flex flex-col justify-end items-center px-10 pb-20">
+              <h1 className="text-4xl md:text-6xl font-bold mb- text-center">
                 Modern Fashion Style
               </h1>
             </div>
@@ -55,7 +55,7 @@ const Hero = () => {
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-black/40" />
-            <div className="absolute inset-0 flex flex-col justify-center items-center px-10">
+            <div className="absolute inset-0 flex flex-col justify-end items-center px-10 pb-20">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-center">
                 Premium Designer Wear
               </h1>
@@ -71,7 +71,7 @@ const Hero = () => {
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-black/40" />
-            <div className="absolute inset-0 flex flex-col justify-center items-center px-10">
+            <div className="absolute inset-0 flex flex-col justify-end items-center px-10 pb-20">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-center">
                 Luxury Fashion Trends
               </h1>
@@ -87,7 +87,7 @@ const Hero = () => {
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-black/40" />
-            <div className="absolute inset-0 flex flex-col justify-center items-center px-10">
+            <div className="absolute inset-0 flex flex-col justify-end items-center px-10 pb-20">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-center">
                 Elegant Modern Wear
               </h1>
@@ -103,7 +103,7 @@ const Hero = () => {
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-black/40" />
-            <div className="absolute inset-0 flex flex-col justify-center items-center px-10">
+            <div className="absolute inset-0 flex flex-col justify-end items-center px-10 pb-20">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-center">
                 New Season Collection
               </h1>
