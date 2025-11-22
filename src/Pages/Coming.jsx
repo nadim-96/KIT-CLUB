@@ -1,5 +1,5 @@
 import React from 'react'
-import ComingCard from '../Component/Comingcard'
+import ComingCard from '../Component/ComingCard'
 
 
 function Coming() {
